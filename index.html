@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harish Chaudhary, Advocate — Revenue & Land Law, Abu Road, Rajasthan</title>
+<meta name="description" content="Harish Chaudhary, Advocate (MBA, LLB, LLM). Revenue and land law before the courts and authorities at Abu Road, District Sirohi, Rajasthan. Consultation by appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b2024;--ink-2:#2c3339;--paper:#f6f2e8;--paper-2:#efe9da;--paper-3:#e8e0cc;
+    --gold:#b08d3a;--gold-soft:#c9a85a;--seal:#7c2b1d;--seal-2:#9a3a28;
+    --field:#33433a;--line:#d8cfb8;--line-2:#c8bc9c;--muted:#74705f;
+    --ph:#9a7b2e; /* placeholder accent */
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);
+    -webkit-font-smoothing:antialiased;line-height:1.6;overflow-x:hidden;
+  }
+  h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',Georgia,serif;letter-spacing:.005em}
+  a{color:inherit;text-decoration:none}
+
+  /* MOBILE-FIRST base. Larger screens enhanced lower down. */
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .eyebrow{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-weight:600}
+  section{padding:52px 0;position:relative}
+  .section-head{margin-bottom:26px}
+  .section-title{font-size:1.9rem;font-weight:600;margin-top:8px;line-height:1.08;max-width:18ch}
+
+  .jali{position:absolute;inset:0;pointer-events:none;opacity:.045;
+    background-image:radial-gradient(circle at 1px 1px, var(--ink) 1px, transparent 0);background-size:20px 20px;}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:600;font-size:.92rem;transition:transform .15s,background .2s,box-shadow .2s;cursor:pointer;border:none;font-family:inherit;width:100%}
+  .btn svg{width:17px;height:17px;flex-shrink:0}
+  .btn-primary{background:var(--seal);color:var(--paper);box-shadow:0 10px 24px -14px rgba(124,43,29,.7)}
+  .btn-primary:active{transform:scale(.98)}
+  .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+  .btn-wa{background:#1f7a4d;color:#fff}
+  .btn-wa:active{transform:scale(.98)}
+
+  /* ---------- NAV ---------- */
+  header{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .3s,box-shadow .3s,border-color .3s;border-bottom:1px solid transparent}
+  header.scrolled{background:rgba(246,242,232,.94);backdrop-filter:blur(10px);border-color:var(--line);box-shadow:0 4px 18px -12px rgba(40,30,10,.3)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:700}
+  .brand b{color:var(--seal)}
+  .navlinks{display:none}
+  .navbtn{background:none;border:1px solid var(--line-2);border-radius:7px;padding:7px 11px;cursor:pointer;font-family:inherit;font-size:.84rem;display:flex;align-items:center;gap:6px}
+
+  /* ---------- HERO ---------- */
+  .hero{padding-top:88px;padding-bottom:44px;
+    background:radial-gradient(700px 420px at 70% 8%, #fbf8f0, transparent),linear-gradient(180deg,var(--paper),var(--paper-2));}
+  .hero .eyebrow{margin-bottom:14px}
+  .hero h1{font-size:clamp(2.6rem,11vw,3.6rem);font-weight:600;line-height:1;margin-bottom:12px}
+  .hero h1 .accent{color:var(--seal);font-style:italic}
+  .hero .quals{font-size:1rem;letter-spacing:.14em;color:var(--field);font-weight:500;margin-bottom:18px}
+  .hero p.lede{font-size:1.04rem;color:var(--muted);margin-bottom:24px}
+  .hero .cta-row{display:flex;flex-direction:column;gap:11px}
+
+  /* photo + seal block */
+  .portrait-wrap{position:relative;margin:0 auto 30px;width:min(290px,78vw)}
+  .portrait{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);
+    box-shadow:0 26px 56px -28px rgba(40,30,10,.5);aspect-ratio:4/5;background:linear-gradient(160deg,var(--paper-3),var(--paper-2))}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+  /* placeholder shown until real photo is dropped in */
+  .portrait .photo-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:20px;gap:10px}
+  .portrait .photo-ph svg{width:46px;height:46px;opacity:.5;color:var(--seal)}
+  .portrait .photo-ph .t{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--ink)}
+  .portrait .photo-ph .s{font-size:.72rem;letter-spacing:.04em}
+  .portrait::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);z-index:2}
+  .badge-seal{position:absolute;right:-14px;bottom:-14px;width:88px;height:88px;background:var(--paper);border-radius:50%;box-shadow:0 8px 22px -10px rgba(40,30,10,.5);display:flex;align-items:center;justify-content:center}
+  .badge-seal svg{width:80px;height:80px}
+  .badge-seal .ring{fill:none;stroke:var(--seal);stroke-width:1.2}
+  .badge-seal .txt{fill:var(--seal);font-family:'Inter',sans-serif;font-size:6px;letter-spacing:1.4px;font-weight:600}
+  .badge-seal .mono{fill:var(--seal);font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700}
+  .badge-seal .spin{transform-origin:center}
+  body.ready .badge-seal .spin{animation:spin 50s linear 1.2s infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- STATS STRIP ---------- */
+  .strip{background:var(--ink);color:var(--paper);padding:30px 0}
+  .strip .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:center}
+  .strip .n{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--gold-soft);line-height:1}
+  .strip .l{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#b8b3a3;margin-top:6px}
+
+  /* ---------- ABOUT ---------- */
+  #about .body p{margin-bottom:14px;color:var(--ink-2);font-size:1rem}
+  #about .body p.first::first-letter{font-family:'Cormorant Garamond',serif;font-size:3rem;float:left;line-height:.8;padding:5px 10px 0 0;color:var(--seal)}
+  .creds{list-style:none;border-top:1px solid var(--line);margin-top:22px}
+  .creds li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .creds .yr{font-family:'Cormorant Garamond',serif;color:var(--seal);font-weight:700;font-size:1.1rem;min-width:54px}
+  .creds .d strong{display:block;font-weight:600;font-size:.98rem}
+  .creds .d span{font-size:.86rem;color:var(--muted)}
+
+  /* ---------- PRACTICE ---------- */
+  #practice{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+  .areas{display:grid;grid-template-columns:1fr;gap:14px;margin-top:8px}
+  .area{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:22px 20px;transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+  .area::before{content:"";position:absolute;top:0;left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+  .area:active{transform:translateY(-3px)}
+  .area:hover::before{transform:scaleX(1)}
+  .area .ic{width:40px;height:40px;border-radius:9px;background:var(--paper-3);display:flex;align-items:center;justify-content:center;color:var(--seal);margin-bottom:13px}
+  .area .ic svg{width:21px;height:21px}
+  .area h3{font-size:1.28rem;font-weight:600;margin-bottom:6px}
+  .area p{font-size:.9rem;color:var(--muted)}
+  .area.feature{background:var(--ink);color:var(--paper)}
+  .area.feature::before{background:var(--gold-soft)}
+  .area.feature .ic{background:#2c3339;color:var(--gold-soft)}
+  .area.feature h3{font-size:1.5rem}
+  .area.feature p{color:#c9c5b6;font-size:.96rem}
+  .area.feature .tag{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);font-weight:600;margin-bottom:5px}
+
+  /* ---------- AREAS SERVED (placeholder) ---------- */
+  #served{background:var(--paper)}
+  .map-card{margin-top:8px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fffdf8}
+  .served-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}
+  .served-grid .cell{background:#fffdf8;padding:16px;font-size:.92rem;color:var(--ink-2);display:flex;align-items:center;gap:9px}
+  .served-grid .cell svg{width:15px;height:15px;color:var(--seal);flex-shrink:0}
+
+  /* ---------- APPROACH ---------- */
+  .steps{display:grid;grid-template-columns:1fr;gap:18px;margin-top:8px}
+  .step{padding-top:14px;border-top:2px solid var(--line-2)}
+  .step .num{font-family:'Cormorant Garamond',serif;font-size:.95rem;color:var(--seal);font-weight:700;letter-spacing:.1em}
+  .step h4{font-size:1.2rem;font-weight:600;margin:5px 0 6px}
+  .step p{font-size:.9rem;color:var(--muted)}
+
+  /* ---------- FAQ (placeholder content, real component) ---------- */
+  #faq{background:linear-gradient(180deg,var(--paper),var(--paper-2))}
+  .faq-list{margin-top:8px;border-top:1px solid var(--line)}
+  .faq-item{border-bottom:1px solid var(--line)}
+  .faq-q{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:16px 0;font-size:1.02rem;font-weight:600;font-family:'Cormorant Garamond',serif;display:flex;justify-content:space-between;align-items:center;gap:14px;color:var(--ink)}
+  .faq-q .ic{color:var(--seal);font-size:1.4rem;transition:transform .25s;flex-shrink:0;line-height:1}
+  .faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.92rem}
+  .faq-a div{padding:0 0 16px}
+
+  /* ---------- VOICES ---------- */
+  #voices{background:var(--paper-2)}
+  .quote{text-align:center}
+  .quote .mark{font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--gold);line-height:.4;height:32px;opacity:.6}
+  .quote p{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:500;line-height:1.4;color:var(--ink);font-style:italic}
+  .quote .who{margin-top:16px;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+  /* ---------- generic PLACEHOLDER styling (dashed, labelled) ---------- */
+  .ph-box{border:1.5px dashed var(--line-2);border-radius:12px;background:rgba(154,123,46,.05);padding:18px;margin-top:14px}
+  .ph-tag{display:inline-flex;align-items:center;gap:7px;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--ph);margin-bottom:8px}
+  .ph-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ph)}
+  .ph-box p{font-size:.86rem;color:var(--muted)}
+
+  /* ---------- CONTACT ---------- */
+  #contact{background:var(--ink);color:var(--paper)}
+  #contact .eyebrow{color:var(--gold-soft)}
+  #contact .section-title{color:var(--paper)}
+  .cdetail{margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid #3a4147}
+  .cdetail .k{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:#9a978a;margin-bottom:5px}
+  .cdetail .v{font-size:1.08rem;font-family:'Cormorant Garamond',serif;font-weight:500}
+  .cdetail a{border-bottom:1px solid #4a5157}
+  .contact-btns{display:flex;gap:10px;margin:18px 0 26px}
+  .contact-btns .btn{width:auto;flex:1}
+  .form{background:#20231d;border:1px solid #383a30;border-radius:12px;padding:18px}
+  .form label{display:block;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;margin:12px 0 5px;color:#bdbaae}
+  .form input,.form textarea{width:100%;padding:12px 13px;border:1px solid #44443c;background:#16180f;color:var(--paper);border-radius:8px;font-family:inherit;font-size:1rem}
+  .form input:focus,.form textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+  .form .btn{margin-top:16px;background:var(--seal);color:#fff}
+  .form .btn:disabled{opacity:.5}
+  .msg{font-size:.82rem;margin-top:11px;min-height:1em}
+  .msg.ok{color:var(--gold-soft)}.msg.err{color:#e2a08f}
+  .note{font-size:.74rem;color:#9a978a;margin-top:9px}
+
+  footer{background:#15170f;color:#8a8779;padding:26px 0;font-size:.8rem}
+  .disclaimer{font-size:.74rem;color:#6f6c60;margin-top:7px}
+
+  /* ---------- reveal & load ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .hero .ld{opacity:0;transform:translateY(14px)}
+  body.ready .hero .ld{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  body.ready .hero h1{transition-delay:.12s}
+  body.ready .hero .quals{transition-delay:.22s}
+  body.ready .hero .lede{transition-delay:.32s}
+  body.ready .hero .cta-row{transition-delay:.42s}
+  .portrait-wrap{opacity:0;transform:scale(.96) translateY(10px)}
+  body.ready .portrait-wrap{opacity:1;transform:none;transition:opacity .7s ease .15s,transform .7s cubic-bezier(.2,.7,.2,1) .15s}
+
+  @media (prefers-reduced-motion:reduce){
+    .reveal,.hero .ld,.portrait-wrap{opacity:1!important;transform:none!important}
+    .badge-seal .spin{animation:none!important}
+  }
+
+  /* ---------- TABLET / DESKTOP enhancements ---------- */
+  @media (min-width:760px){
+    .wrap{padding:0 28px}
+    section{padding:84px 0}
+    .section-title{font-size:2.7rem}
+    .navlinks{display:flex;gap:30px;list-style:none;font-size:.88rem;font-weight:500}
+    .navlinks a{color:var(--muted);transition:color .2s;position:relative}
+    .navlinks a:hover{color:var(--ink)}
+    .navlinks a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--gold);transition:width .25s}
+    .navlinks a:hover::after{width:100%}
+    .navlinks .nav-cta{padding:9px 18px;border:1px solid var(--ink);border-radius:7px;color:var(--ink)!important;font-weight:600}
+    .navlinks .nav-cta:hover{background:var(--ink);color:var(--paper)!important}
+    .navbtn{display:none}
+    nav{height:70px}.brand{font-size:1.3rem}
+    .hero{padding-top:120px;padding-bottom:80px}
+    .hero .grid{display:grid;grid-template-columns:1.25fr .9fr;gap:50px;align-items:center}
+    .hero h1{font-size:clamp(3rem,5.5vw,4.6rem)}
+    .hero .quals{font-size:1.12rem}
+    .hero p.lede{font-size:1.12rem;max-width:46ch}
+    .hero .cta-row{flex-direction:row;flex-wrap:wrap}
+    .hero .cta-row .btn{width:auto}
+    .portrait-wrap{width:300px;margin:0;order:2}
+    .badge-seal{width:104px;height:104px}.badge-seal svg{width:94px;height:94px}
+    .strip{padding:42px 0}.strip .n{font-size:2.5rem}.strip .l{font-size:.72rem;letter-spacing:.16em}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    .areas{grid-template-columns:repeat(3,1fr);gap:18px}
+    .area{padding:28px 24px}
+    .area.feature{grid-column:span 3;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+    .area.feature .ic{width:54px;height:54px}.area.feature .ic svg{width:27px;height:27px}
+    .area.feature h3{font-size:1.8rem}.area.feature p{font-size:1rem;max-width:62ch}
+    .served-grid{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+    .step h4{font-size:1.3rem}
+    .quote p{font-size:1.9rem}.quote{max-width:760px;margin:0 auto}
+    .faq-list{max-width:780px}
+    .faq-q{font-size:1.12rem;padding:18px 0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+    .cdetail .v{font-size:1.2rem}
+    footer .inner{display:flex;justify-content:space-between;gap:14px;align-items:center}
+  }
+  @media (min-width:760px){.hero-text{order:1}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">Harish Chaudhary <b>·</b> Advocate</a>
+      <ul class="navlinks" id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact" class="nav-cta">Consult</a></li>
+      </ul>
+      <button class="navbtn" id="navbtn" aria-label="Menu">☰ Menu</button>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="grid">
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <img src="harish hero photo.png" alt="Harish Chaudhary, Advocate" loading="eager">
+        </div>
+        <div class="badge-seal" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle class="ring" cx="50" cy="50" r="47"/>
+            <circle class="ring" cx="50" cy="50" r="34"/>
+            <g class="spin">
+              <path id="arc" d="M50,8 a42,42 0 1,1 -0.1,0" fill="none"/>
+              <text class="txt"><textPath href="#arc" startOffset="0%">· ADVOCATE · ABU ROAD · SIROHI · RAJASTHAN </textPath></text>
+            </g>
+            <text class="mono" x="50" y="59" text-anchor="middle">HC</text>
+          </svg>
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="eyebrow ld">Bar Council of Rajasthan · Abu Road</p>
+        <h1 class="ld">Counsel in <span class="accent">revenue</span> &amp; land law.</h1>
+        <p class="quals ld">MBA &nbsp;·&nbsp; LLB &nbsp;·&nbsp; LLM</p>
+        <p class="lede ld">Representing families, farmers and businesses across District Sirohi in mutation, partition, tenancy and land-record matters — argued with clarity and seen through with care.</p>
+        <div class="cta-row ld">
+          <a href="#contact" class="btn btn-primary">Request a consultation</a>
+          <a href="https://wa.me/919667331155" target="_blank" rel="noopener" class="btn btn-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1.1.1-1.7-.1-.4-.1-1-.3-1.6-.6-2.9-1.3-4.8-4.2-4.9-4.4-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.6 1.6.3.1.5.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.2.1.7-.1 1.2z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="strip">
+  <div class="wrap">
+    <div class="grid">
+      <div><div class="n">3</div><div class="l">PG degrees</div></div>
+      <div><div class="n">Sirohi</div><div class="l">Jurisdiction</div></div>
+      <div><div class="n">Revenue</div><div class="l">Core practice</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="jali"></div>
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">Law read closely, business understood plainly.</h2>
+      </div>
+      <div class="body reveal">
+        <p class="first">Harish Chaudhary is an advocate based in Abu Road, District Sirohi, with a practice built around revenue and land law — the everyday questions of who owns what, how it passes between generations, and how to set the record straight when it goes wrong.</p>
+        <p>An unusual pairing of training shapes the work: a master's in business administration alongside a master's in law. A matter is read not only as a legal question but as a practical one — what it costs, how long it takes, and what outcome actually serves the client.</p>
+        <ul class="creds">
+          <li><span class="yr">LLM</span><span class="d"><strong>Master of Laws</strong><span>Advanced specialisation in law</span></span></li>
+          <li><span class="yr">MBA</span><span class="d"><strong>Master of Business Administration</strong><span>Commercial and management grounding</span></span></li>
+          <li><span class="yr">LLB</span><span class="d"><strong>Bachelor of Laws</strong><span>Foundation in litigation and procedure</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section id="practice">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Practice Areas</p>
+      <h2 class="section-title">What the chamber handles.</h2>
+    </div>
+    <div class="areas">
+      <div class="area feature reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+        <div><div class="tag">Primary focus</div><h3>Revenue cases</h3>
+          <p>Mutation and namantaran, partition of agricultural holdings, tenancy and khatedari disputes, boundary and demarcation matters, and proceedings before the Tehsildar, SDO and revenue appellate authorities.</p></div>
+      </div>
+      <div class="area reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l9-6 9 6v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M9 21v-7h6v7"/></svg></div><h3>Land &amp; property</h3><p>Title questions, possession and encroachment claims, sale-deed issues, and disputes over inherited or jointly held property.</p></div>
+      <div class="area reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 7l7-4 7 4M4 7h16M6 7v8a3 3 0 0 0 6 0V7M12 15a3 3 0 0 0 6 0V7"/></svg></div><h3>Civil litigation</h3><p>Suits for recovery, injunctions, declarations and specific performance, handled with attention to procedural detail.</p></div>
+      <div class="area reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-3M9 3v4h6V3M9 12h6M9 16h4"/></svg></div><h3>Advisory</h3><p>Opinions, due diligence on land records, and practical guidance before a dispute begins.</p></div>
+      <div class="area reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Documentation</h3><p>Agreements, notices, affidavits, sale deeds and related drafting — prepared accurately and explained clearly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS SERVED (PLACEHOLDER 1) -->
+<section id="served">
+  <div class="jali"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Areas Served</p>
+      <h2 class="section-title">Where the chamber appears.</h2>
+    </div>
+    <div class="reveal">
+      <div class="ph-tag">Placeholder · confirm with client</div>
+      <div class="map-card">
+        <div class="served-grid">
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Abu Road</div>
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sirohi</div>
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Pindwara</div>
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Reodar</div>
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sheoganj</div>
+          <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>+ tehsils to add</div>
+        </div>
+      </div>
+      <p class="ph-box" style="border:none;background:none;padding:10px 0 0;font-size:.82rem">Discuss with client: exact tehsils / villages covered, and whether to embed a Google Map of the office.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section id="approach">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">How It Works</p>
+      <h2 class="section-title">From first call to resolution.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">Step 01</div><h4>Consultation</h4><p>Bring your documents — land records, deeds, notices. The position is assessed and an honest view of options, cost and timeline is given.</p></div>
+      <div class="step reveal"><div class="num">Step 02</div><h4>Strategy</h4><p>A clear plan is set: which authority or court, what evidence is needed, and the most direct route to the outcome.</p></div>
+      <div class="step reveal"><div class="num">Step 03</div><h4>Representation</h4><p>Your matter is argued and followed through, with plain-language updates at each stage.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS (PLACEHOLDER 2) -->
+<section id="credentials">
+  <div class="jali"></div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Credentials &amp; Recognition</p>
+      <h2 class="section-title">Standing &amp; associations.</h2>
+    </div>
+    <div class="ph-box reveal">
+      <div class="ph-tag">Placeholder · confirm with client</div>
+      <p>A space for memberships (e.g. local Bar Association), any positions held, notable recognitions, or professional affiliations the client wishes to highlight. We will fill this in after discussing what he is comfortable publishing. Please do not include the Bar enrolment number here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ (PLACEHOLDER 3 - real component, placeholder copy) -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Common Questions</p>
+      <h2 class="section-title">Before you get in touch.</h2>
+    </div>
+    <div class="reveal">
+      <div class="ph-tag">Placeholder answers · confirm with client</div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">What is a revenue case?<span class="ic">+</span></button><div class="faq-a"><div>Draft answer — confirm wording with client. Revenue cases concern agricultural land and government land records: mutation after inheritance or sale, partition, tenancy rights, and boundary disputes, usually heard by revenue officers such as the Tehsildar or SDO.</div></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">What should I bring to the first meeting?<span class="ic">+</span></button><div class="faq-a"><div>Draft answer — confirm with client. Bring land records (jamabandi/khatauni), any deed or will, identity proof, and any notices received. Even partial documents help.</div></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">How are fees decided?<span class="ic">+</span></button><div class="faq-a"><div>Draft answer — confirm with client. Fees depend on the nature and stage of the matter; an estimate is given at the first consultation.</div></div></div>
+        <div class="faq-item"><button class="faq-q" aria-expanded="false">[Add more questions with the client]<span class="ic">+</span></button><div class="faq-a"><div>Placeholder — collect the questions clients actually ask and we will add them here.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section id="voices">
+  <div class="wrap">
+    <div class="quote reveal">
+      <div class="mark">&ldquo;</div>
+      <p>He explained a complicated land matter so our whole family could understand, and saw it through to the end.</p>
+      <div class="who">— Client testimonial · placeholder</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Contact</p>
+      <h2 class="section-title">Speak to the chamber.</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="cdetail"><div class="k">Phone</div><div class="v"><a href="tel:+919667331155">+91 96673 31155</a></div></div>
+        <div class="cdetail"><div class="k">Email</div><div class="v"><a href="mailto:adv.chaudhary.harish@gmail.com">adv.chaudhary.harish@gmail.com</a></div></div>
+        <div class="cdetail"><div class="k">Chamber</div><div class="v" style="line-height:1.4">Near Chaudhary Hotel, Mount Road,<br>Akrabhatta, Abu Road, Rajasthan</div></div>
+        <div class="cdetail"><div class="k">Hours</div><div class="v">By appointment · Hindi &amp; English</div></div>
+        <div class="contact-btns">
+          <a href="tel:+919667331155" class="btn btn-ghost" style="border-color:#4a5157;color:var(--paper)">Call</a>
+          <a href="https://wa.me/919667331155" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="form">
+          <label for="nm">Name</label><input id="nm" type="text" autocomplete="name">
+          <label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel">
+          <label for="em">Email (optional)</label><input id="em" type="email" autocomplete="email">
+          <label for="ms">Your matter (briefly)</label><textarea id="ms" rows="4"></textarea>
+          <button id="send" type="button" class="btn">Send enquiry</button>
+          <p class="msg" id="msg"></p>
+          <p class="note">Sent directly to the chamber. Please don't include confidential case details here.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="inner">
+      <div>
+        <div>© <span id="yr"></span> Harish Chaudhary, Advocate · Abu Road, District Sirohi, Rajasthan</div>
+        <div class="disclaimer">For general information only. Nothing here is legal advice or solicitation, and contacting the chamber does not create an advocate–client relationship.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready');});});
+  var hdr=document.getElementById('hdr');
+  window.addEventListener('scroll',function(){hdr.classList.toggle('scrolled',window.scrollY>30);});
+  var navbtn=document.getElementById('navbtn'),menu=document.getElementById('menu');
+  navbtn.addEventListener('click',function(){
+    var open=menu.style.display==='flex';
+    menu.style.display=open?'':'flex';
+    if(!open){menu.style.cssText='display:flex;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:18px 20px;gap:16px;list-style:none';}
+  });
+  menu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){if(window.innerWidth<760)menu.style.cssText='';});});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  document.querySelectorAll('.faq-q').forEach(function(q){q.addEventListener('click',function(){var o=q.getAttribute('aria-expanded')==='true',a=q.nextElementSibling;q.setAttribute('aria-expanded',!o);a.style.maxHeight=o?null:a.scrollHeight+'px';});});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+
+  // To save enquiries to Google Sheets, paste your Apps Script URL (steps in google-sheets-setup.md). Falls back to email.
+  var SHEET_ENDPOINT = "";
+  var send=document.getElementById('send'),msg=document.getElementById('msg');
+  send.addEventListener('click',function(){
+    var nm=document.getElementById('nm').value.trim(),ph=document.getElementById('ph').value.trim(),em=document.getElementById('em').value.trim(),ms=document.getElementById('ms').value.trim();
+    msg.className='msg';
+    if(!nm||!ph){msg.textContent='Please add your name and phone.';msg.className='msg err';return;}
+    if(SHEET_ENDPOINT){
+      send.disabled=true;msg.textContent='Sending…';
+      fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm,phone:ph,email:em,matter:ms,at:new Date().toISOString()})})
+        .then(function(){msg.textContent='Thank you — your enquiry has been sent.';msg.className='msg ok';['nm','ph','em','ms'].forEach(function(id){document.getElementById(id).value='';});})
+        .catch(function(){msg.textContent='Could not send. Please call or WhatsApp instead.';msg.className='msg err';})
+        .finally(function(){send.disabled=false;});
+    }else{
+      var body=encodeURIComponent('Name: '+nm+'\nPhone: '+ph+(em?'\nEmail: '+em:'')+'\n\nMatter:\n'+ms);
+      window.location.href='mailto:adv.chaudhary.harish@gmail.com?subject='+encodeURIComponent('Enquiry — '+nm)+'&body='+body;
+      msg.textContent='Opening your email app…';msg.className='msg ok';
+    }
+  });
+</script>
+</body>
+</html>
